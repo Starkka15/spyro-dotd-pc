@@ -9,6 +9,9 @@ SDK providing the Xbox 360 kernel, GPU (Direct3D 12 or Vulkan) and audio.
 > point to build on (features, fixes, polish), not a finished or maintained product. If
 > you feel up to it, feel free to continue the work; forks and pull requests are welcome.
 
+> **Issues are on hold.** I've seen the open issues and they will be worked on,
+> but I'm working on another project at the moment.
+
 **This repository contains none of the game.** You need your own copy of The
 Legend of Spyro: Dawn of the Dragon for the Xbox 360 (USA/Europe disc).
 Setup copies the game's files from an Xbox 360 disc image (.iso, full or
